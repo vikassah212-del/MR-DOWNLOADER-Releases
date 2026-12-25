@@ -1,0 +1,10 @@
+   {
+     "latest_version": "1.5.0",
+     "version_code": 8,
+     "min_version_code": 1,
+     "force_update": false,
+     "changelog": "MR DOWNLOADER v1.5.0\n- Instagram Reel MP4 fix & Photo/Post 4K HD\n- Combined Universal APK (32+64-bit)\n- In-App Auto-Updater & Force Update support",
+     "apk_universal_url": "https://github.com/vikassah212-del/MR-DOWNLOADER-Releases/releases/latest/download/MR-Downloader-Universal.apk",
+     "apk_arm64_url": "https://github.com/vikassah212-del/MR-DOWNLOADER-Releases/releases/latest/download/MR-Downloader-arm64-v8a.apk",
+     "apk_armeabi_url": "https://github.com/vikassah212-del/MR-DOWNLOADER-Releases/releases/latest/download/MR-Downloader-armeabi-v7a.apk"
+   }
