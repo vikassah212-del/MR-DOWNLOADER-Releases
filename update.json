@@ -1,0 +1,8 @@
+{
+  "latest_version": "1.5.1",
+  "version_code": 9,
+  "min_version_code": 1,
+  "force_update": false,
+  "changelog": "MR DOWNLOADER v1.5.1\n- Single Universal APK (32-bit + 64-bit combined)\n- Instagram Reel MP4 fix & Photo/Post 4K HD\n- YouTube 4K/1080p & Spotify MP3 320k HQ\n- In-App Auto-Updater & Force Update support",
+  "apk_universal_url": "https://github.com/vikassah212-del/MR-DOWNLOADER-Releases/releases/latest/download/MR-Downloader-Universal.apk"
+}
